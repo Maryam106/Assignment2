@@ -45,8 +45,13 @@ for ($i = 2; $i * $i <= $number; $i++) {
         }         
 }
 echo "<h3>Question 5</h3>"; 
-echo "Don't Know how to do it";
-
+$number=1210;
+$reverse=strrev($number);
+if($number == $reverse){
+    echo"Yes";
+}else{
+    echo"No";
+}
 echo "<h3>Question 6</h3>"; 
 $x=6;
 for ($i =1; $i <= $x; $i++) {
